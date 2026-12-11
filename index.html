@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ست الكل — تطبيق مصري للمساعدة اليومية</title>
+<meta name="description" content="ست الكل تطبيق مصري بسيط يساعدك تدير يومك: مصاريفك، أذكارك، نقاطك، واهتماماتك، بلغة عربية سهلة.">
+<style>
+  :root{
+    --ink:#1f2430;
+    --muted:#5c6470;
+    --gold:#b8860b;
+    --soft:#faf7f2;
+    --line:#e8e2d8;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--soft);
+    color:var(--ink);
+    font-family:"Segoe UI","Tahoma","Noto Naskh Arabic",Arial,sans-serif;
+    line-height:1.9;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:48px 22px 64px}
+  header{text-align:center;padding:18px 0 8px}
+  .mark{
+    width:74px;height:74px;border-radius:50%;
+    background:linear-gradient(145deg,#f6e7c8,#e6c98a);
+    border:1px solid #e0cd9e;
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 18px;
+    font-size:30px;
+  }
+  h1{font-size:34px;margin:0 0 10px;letter-spacing:0}
+  .tagline{color:var(--muted);font-size:18px;margin:0 auto;max-width:520px}
+  .intro{
+    background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:24px 24px;margin:34px 0;font-size:17px;
+  }
+  h2{font-size:21px;margin:36px 0 14px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:560px){.cards{grid-template-columns:1fr}}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;
+  }
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card p{margin:0;color:var(--muted);font-size:15px;line-height:1.8}
+  footer{
+    margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:15px;text-align:center;
+  }
+  a{color:var(--gold);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .mail{direction:ltr;display:inline-block;unicode-bidi:embed}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">🌿</div>
+    <h1>ست الكل</h1>
+    <p class="tagline">تطبيق مصري للمساعدة اليومية، بلغة سهلة وقريبة من القلب.</p>
+  </header>
+
+  <div class="intro">
+    «ست الكل» تطبيق أندرويد مصري بيجمع لك حاجاتك اليومية في مكان واحد: تتابع مصاريفك،
+    تقرأ أذكارك، تتابع نقاطك ومكافآتك، وتختار اهتماماتك اللي تهمك. الواجهة كلها بالعربي،
+    بسيطة ومريحة، ومصمّمة تناسب الاستخدام اليومي السريع.
+  </div>
+
+  <h2>إيه اللي بتلاقيه في التطبيق؟</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>فلوسي</h3>
+      <p>تسجّل دخلك ومصاريفك بسهولة، وتشوف فاضل معاك قد إيه.</p>
+    </div>
+    <div class="card">
+      <h3>أذكار ودعاء</h3>
+      <p>أذكار اليوم ودعاء يومي في مكان واحد، بشكل هادي وبسيط.</p>
+    </div>
+    <div class="card">
+      <h3>نقاطي</h3>
+      <p>تجمّع نقاط مع كل استخدام، وتشوف مستواك ومكافآتك.</p>
+    </div>
+    <div class="card">
+      <h3>اهتماماتي</h3>
+      <p>تختار الاهتمامات اللي تهمك، والتطبيق يرتّب لك المحتوى على مزاجك.</p>
+    </div>
+  </div>
+
+  <h2>تسجيل الدخول بحساب جوجل</h2>
+  <p>
+    تقدر تدخل التطبيق بحساب جوجل عشان بياناتك تتزامن على أي موبايل تستخدمه.
+    بنستخدم من حساب جوجل الاسم والإيميل بس، ومش بنوصل لأي حاجة تانية في حسابك.
+    كل التفاصيل في <a href="privacy.html">سياسة الخصوصية</a>.
+  </p>
+
+  <footer>
+    <p>للتواصل والاستفسارات: <a class="mail" href="mailto:mohfawzy397@gmail.com">mohfawzy397@gmail.com</a></p>
+    <p><a href="privacy.html">سياسة الخصوصية</a></p>
+  </footer>
+</div>
+</body>
+</html>
